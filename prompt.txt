@@ -1,0 +1,3 @@
+再帮我参加几个竞赛，能参加的都参加了
+
+Build a trading bot for the make.fun bounty "BTC Ledger: Trade 3 Assets, Keep the Most BTC" (u-elha-btc-ledger-trade-14-assets-keep-the-most-2f05f6c4): a program that answers one decision per 15-minute candle line on stdin (buy/sell/hold with a percent of total holdings), starting with 1 BTC of paper money, trading ETH, SOL and RAY quoted in BTC, 0.3% fee per trade, scored on final BTC x (1 - worst drawdown) over 72 hours of candles. Deterministic, all-integer arithmetic, no network, no randomness. See STRATEGY.md for how it decides.
